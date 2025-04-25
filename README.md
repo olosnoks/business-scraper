@@ -36,12 +36,12 @@ business-scraper/
 ---
 
 ## ✨ How It Works
-1. You provide a list of ZIP codes
-2. The app fetches businesses from Google Maps via SerpAPI
-3. It filters out:
+1. You provide a list of ZIP codes https://www.freemaptools.com/find-zip-codes-inside-radius.htm
+3. The app fetches businesses from Google Maps via SerpAPI
+4. It filters out:
    - Real websites
    - Keeps entries with no site or social links
-4. Results are saved to a local SQLite database
+5. Results are saved to a local SQLite database
 
 ---
 
