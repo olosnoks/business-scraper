@@ -49,7 +49,7 @@ business-scraper/
 
 ### 1. Clone the Repository
 ```bash
-git clone 
+git clone git@github.com:olosnoks/business-scraper.git
 cd business-scraper
 ```
 
