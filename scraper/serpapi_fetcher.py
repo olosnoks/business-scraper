@@ -1,7 +1,7 @@
 import requests
 
 # TODO: Insert your SerpAPI key here
-API_KEY = "ab59e76a18f1b78d1e6f32c0e2ab2d57d535849125b693cd8203cecc890e3801"
+API_KEY = "getYourOwnAPIKey"
 
 def fetch_businesses_for_zip(zip_code):
     url = "https://serpapi.com/search.json"
